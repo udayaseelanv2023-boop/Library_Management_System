@@ -1,8 +1,9 @@
-# Student Registration Module
+# Login Feature
 
-def register_student(student_id, student_name):
-    print(f"Student ID: {student_id}")
-    print(f"Student Name: {student_name}")
-    print("Student registered successfully")
+def login(username, password):
+    if username == "admin" and password == "admin123":
+        print("Login successful")
+    else:
+        print("Invalid credentials")
 
-register_student(101, "Arun")
+login("admin", "admin123")
